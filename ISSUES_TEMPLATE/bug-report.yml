@@ -1,0 +1,40 @@
+name: Bug Report
+description: Report unexpected behavior, crashes, or regressions
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of what the bug is.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: Exact commands, flags, or steps to trigger the behavior.
+      placeholder: |
+        1. Run command '...'
+        2. Pass config '...'
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs / Output
+      description: Paste any stack traces or error output (redact sensitive tokens/IPs).
+      render: shell
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, architecture, runtime version, or container tag.
+      placeholder: "e.g., Debian 12 / Go 1.23 / Docker 27.x"
+    validations:
+      required: true
